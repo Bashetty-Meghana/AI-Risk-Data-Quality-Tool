@@ -271,7 +271,41 @@ Run `streamlit run dashboard/app.py` to explore the 4 interactive workspaces:
 3. **ML Anomaly Detection**: Statistical outlier KPIs, Isolation Forest score distribution histogram, Account Balance vs. Transaction Amount scatter plot, compliance disclaimer, and anomaly-only CSV export.
 4. **Customer Risk Explorer**: Real-time search across ID/name/email/city/risk reasons, multi-filters (Risk Level, ML Anomaly status, City, Account Type), formatted customer table, and filtered/complete CSV downloads.
 
-*(Tip: Once you capture screenshots locally, place them in a `docs/images/` folder and embed them here with Markdown image links.)*
+---
+
+## Application Screenshots
+
+All screenshots below are captured directly from the live running Streamlit application using the default 100-record dataset (`data/customer_data.csv`).
+
+### 1. Main Dashboard & Executive KPIs
+Displays sidebar navigation, CSV upload controls, total customer KPI (`100`), High/Medium/Low risk counts (`6`, `5`, `89`), ML anomaly count (`5`), and the risk classification policy banner.
+
+![Main Dashboard](screenshots/dashboard.png)
+
+### 2. Risk Distribution & Summary Export
+Shows the side-by-side customer count bar chart and percentage donut chart across risk tiers alongside the Data Quality Issue Summary table, full CSV report download button, and High-Risk Priority Review Queue.
+
+![Risk Distribution](screenshots/risk_distribution.png)
+
+### 3. Data Quality Analysis
+Details rule-based validation metrics (`100` rows, `9` columns, `7` issue groups, `1` duplicate row), detected issue breakdown table and horizontal bar chart, column-level profiling, and validation rules reference.
+
+![Data Quality Analysis](screenshots/data_quality_analysis.png)
+
+### 4. ML Anomaly Detection (Isolation Forest)
+Presents the statistical anomaly compliance notice, ML summary KPIs (`5` outliers at `5.0%`), Isolation Forest anomaly score distribution histogram, Account Balance vs. Transaction Amount scatter plot, and the flagged statistical outliers table.
+
+![Anomaly Detection](screenshots/anomaly_detection.png)
+
+### 5. Customer Risk Assessment Explorer
+Provides real-time text search and multi-select filtering by Risk Level, ML Anomaly Status, City, and Account Type over the assessed customer dataset.
+
+![Customer Risk Report](screenshots/customer_risk_report.png)
+
+### 6. CSV Upload & Report Download
+Demonstrates sidebar custom CSV upload, sample CSV template download, and bottom export buttons for downloading either the filtered customer view or the complete risk assessment report.
+
+![CSV Upload and Report Download](screenshots/report_download.png)
 
 ---
 
