@@ -120,6 +120,7 @@ AI-Risk-Data-Quality-Tool/
 │   └── customer_data.csv          # Default synthetic customer dataset (100 rows)
 ├── reports/
 │   └── customer_risk_report.csv   # Generated risk assessment CSV output
+├── screenshots/                   # Dashboard screenshots embedded in README
 ├── src/
 │   ├── __init__.py
 │   ├── anomaly_detection.py       # Isolation Forest preprocessing & scoring
@@ -135,7 +136,6 @@ AI-Risk-Data-Quality-Tool/
 │   ├── test_quality_checks.py     # Rule-based validation unit tests
 │   └── test_risk_assessment.py    # Risk priority & pipeline integration tests
 ├── .gitignore
-├── INTERVIEW_PREPARATION.md       # Interview guide & 28 technical Q&As
 ├── README.md
 └── requirements.txt
 ```

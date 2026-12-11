@@ -32,3 +32,6 @@ credentials.json
 .DS_Store
 Thumbs.db
 *.log
+
+# Local personal study notes
+INTERVIEW_PREPARATION.md
